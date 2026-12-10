@@ -232,6 +232,15 @@ extract → bronze → silver → gold
 
 As tarefas possuem `depends_on`, e o parâmetro `ano` tem valor padrão `2019`.
 
+### Job no Databricks
+
+```mermaid
+flowchart LR
+    A[extract<br/>01_extract.ipynb] --> B[bronze<br/>02_bronze.ipynb]
+    B --> C[silver<br/>03_silver.ipynb]
+    C --> D[gold<br/>04_gold.ipynb]
+```
+
 ## Como executar o projeto
 
 ### Pré-requisitos

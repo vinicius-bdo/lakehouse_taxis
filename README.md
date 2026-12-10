@@ -282,7 +282,7 @@ databricks bundle deploy -t dev -p dev
 databricks bundle run -t dev -p dev taxis_pipeline
 ```
 
-### 6. Executar outro ano
+### 6. Executar outro ano -- caso esteja disponível na fonte.
 
 ```powershell
 databricks bundle run -t dev -p dev taxis_pipeline --params ano=2020

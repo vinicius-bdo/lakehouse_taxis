@@ -242,31 +242,38 @@ As tarefas possuem `depends_on`, e o parâmetro `ano` tem valor padrão `2019`.
 - Unity Catalog habilitado;
 - permissões para criar catálogo, schemas, volumes, tabelas e jobs.
 
-### 1. Autenticar
+### 1. Clonar o repositório
+
+```powershell
+git clone https://github.com/vinicius-bdo/lakehouse_taxis.git
+cd lakehouse_taxis
+```
+
+### 2. Autenticar
 
 ```powershell
 databricks auth login --host https://<workspace-url> --profile dev
 ```
 
-### 2. Validar o bundle
+### 3. Validar o bundle
 
 ```powershell
 databricks bundle validate -t dev -p dev
 ```
 
-### 3. Publicar o bundle
+### 4. Publicar o bundle
 
 ```powershell
 databricks bundle deploy -t dev -p dev
 ```
 
-### 4. Executar o pipeline
+### 5. Executar o pipeline
 
 ```powershell
 databricks bundle run -t dev -p dev taxis_pipeline
 ```
 
-### 5. Executar outro ano
+### 6. Executar outro ano
 
 ```powershell
 databricks bundle run -t dev -p dev taxis_pipeline --params ano=2020
